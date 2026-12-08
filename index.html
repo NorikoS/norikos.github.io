@@ -1,1 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>HTMLテストページ</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 40px;
+      line-height: 1.6;
+    }
+    button {
+      padding: 8px 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>テスト表示</h1>
+  <p>HTMLとCSSの基本表示を確認するページです。</p>
+  <button id="btn">クリックテスト</button>
+  <p id="msg"></p>
 
+  <script>
+    document.getElementById("btn").addEventListener("click", () => {
+      document.getElementById("msg").textContent = "JavaScriptが動作しました！";
+    });
+  </script>
+</body>
+</html>
