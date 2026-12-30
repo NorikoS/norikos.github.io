@@ -1,32 +1,115 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <title>HTML test page</title>
-  <style>
-    body {
-      font-family: sans-serif;
-      margin: 60px;
-      line-height: 1.6;
-    }
-    button {
-      padding: 8px 16px;
-      cursor: pointer;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pacific Advisors｜地方の中小企業の海外販路開拓</title>
+<meta name="description" content="地方の中小企業の商品を海外へ。市場選び、商品と価格の調整、バイヤー開拓、商談、輸出実務まで支援します。">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Show test</h1>
-  <p>HTMLとCSSの基本表示を確認するページです。</p>
-  <button id="btn">Click test</button>
-  <p id="msg"></p>
+<header>
+<a class="brand" href="index.html">Pacific Advisors</a>
+<nav aria-label="メインメニュー"><a href="#service">支援内容</a><a href="#flow">進め方</a><a href="#products">対象商品</a><a href="#faq">よくある質問</a><a href="#about">事業概要</a><a href="#contact">お問い合わせ</a><a href="en/index.html" lang="en">English</a></nav>
+</header>
+<main>
+<section class="hero">
+<div class="hero-text">
+<h1>地方でつくった商品を、海外の売り場へ。</h1>
+<p>中小企業の海外販路開拓を支援します。どの国で売るかを決めるところから、バイヤーとの商談、初回の出荷まで一緒に進めます。</p>
+<a class="btn" href="#contact">海外販売について相談する</a>
+</div>
+<img src="hero.svg" alt="港に並ぶ日本酒、お茶、器、風呂敷包みと、沖へ出る貨物船">
+</section>
 
-  <img src="dog.jpeg" alt="A sunny mountain view" width="300">
+<section class="band two">
+<h2>こんなところで止まっていませんか</h2>
+<ul class="worry">
+<li>海外で売れそうだが、どの国から始めればよいか分からない</li>
+<li>展示会に出たものの、名刺交換で終わってしまった</li>
+<li>英語でのメールや商談に対応できる社員がいない</li>
+<li>送料や関税を含めた海外向けの価格の決め方が分からない</li>
+<li>海外から問い合わせが来たが、契約や輸出の手続きが不安だ</li>
+</ul>
+</section>
 
-  <script>
-    document.getElementById("btn").addEventListener("click", () => {
-      document.getElementById("msg").textContent = "JavaScriptが動作しました！";
-    });
-  </script>
+<section class="band peach" id="service">
+<h2>支援内容</h2>
+<div class="grid">
+<div><h3>売る国と売り先を決める</h3><p>市場の規模、競合の価格、輸入規制を調べ、最初に狙う国と販売チャネルを絞ります。</p></div>
+<div><h3>商品と価格を整える</h3><p>容量、包装、表示を現地に合わせて見直し、物流費や流通の利幅を含めた輸出価格を組み立てます。</p></div>
+<div><h3>英語の資料をつくる</h3><p>商品の背景や製法が伝わる紹介文、価格表、商品シートなど、バイヤーが判断に使う資料を用意します。</p></div>
+<div><h3>バイヤーを探す</h3><p>輸入業者、専門店、飲食店、オンラインストアから候補を選び、連絡と提案を行います。</p></div>
+<div><h3>商談を進める</h3><p>オンライン商談や展示会に同席し、通訳、条件の調整、商談後の連絡まで対応します。</p></div>
+<div><h3>輸出の実務を整える</h3><p>必要書類、輸送方法、決済条件を整理し、通関業者や専門家と連携して初回の出荷につなげます。</p></div>
+</div>
+</section>
+
+<section class="band sea" id="flow">
+<h2>ご相談から継続販売までの進め方</h2>
+<ol>
+<li><b>現状を伺う</b><p>商品、生産量、原価、これまでの海外での実績を伺い、輸出の見込みと課題を整理します。</p><span>決めること：目標と予算</span></li>
+<li><b>市場を絞る</b><p>候補国を比べ、規制と価格の両面から、最初の市場と売り先を選びます。</p><span>できるもの：販路開拓の計画</span></li>
+<li><b>売る準備をする</b><p>輸出価格、英語資料、サンプル、取引条件をそろえます。</p><span>できるもの：商談用の資料一式</span></li>
+<li><b>提案と商談</b><p>候補のバイヤーに提案し、反応を見ながら商品や条件を直します。</p><span>決めること：初回注文の条件</span></li>
+<li><b>出荷と継続</b><p>初回の出荷を見届け、売れ行きを確かめて追加注文や次の市場につなげます。</p><span>決めること：次に広げる先</span></li>
+</ol>
+</section>
+
+<section class="band" id="products">
+<h2>商品ごとに、早めに確認したいこと</h2>
+<dl>
+<div><dt>食品・お茶・調味料</dt><dd>原材料と添加物の規制、賞味期限、現地語の表示。米国向けは食品施設の登録、EU向けは動物性原料の扱いが要点です。</dd></div>
+<div><dt>日本酒・焼酎・ワイン</dt><dd>輸出に必要な酒類の免許、輸入国側の許可と酒税、輸送中の温度管理。</dd></div>
+<div><dt>陶磁器・漆器・食器</dt><dd>食品に触れる製品の安全基準、破損を防ぐ梱包、食洗機や電子レンジの可否表示。</dd></div>
+<div><dt>刃物・道具・金属製品</dt><dd>販売や配送の年齢制限、国ごとの輸送ルール、手入れ方法の説明。</dd></div>
+<div><dt>繊維・雑貨・木工品</dt><dd>素材と原産国の表示、サイズ表記、動植物由来の素材に関する規制。</dd></div>
+<div><dt>化粧品</dt><dd>成分規制と届出、現地の責任者の設置、使える効能表現の違い。</dd></div>
+</dl>
+<p class="note">規制は国や商品によって異なり、改正もあります。実際の輸出時には、最新の情報を当局や専門家に確認します。</p>
+</section>
+
+<section class="band peach">
+<div class="two"><h2 style="margin:0">海外バイヤーの仕入れも支援しています</h2>
+<div><p>日本の商品を輸入したい海外の小売店、飲食店、卸売業者向けに、メーカー探しから商談、出荷の調整まで支援しています。詳しくは英語ページをご覧ください。</p><p style="margin-top:12px"><a href="en/index.html"><b>英語ページを見る</b></a></p></div></div>
+</section>
+
+<section class="band" id="faq">
+<h2>よくある質問</h2>
+<details open><summary>輸出の経験がまったくなくても相談できますか</summary><p>はい。輸出できる商品かどうか、どの国が合いそうかを整理するところから始めます。</p></details>
+<details><summary>生産量が少なくても海外に売れますか</summary><p>量販店向けの大量供給は難しくても、専門店や飲食店など少量から扱う売り先があります。無理なく続けられる量を先に決め、それに合う相手を探します。</p></details>
+<details><summary>英語ができる社員がいません</summary><p>バイヤーとの連絡や商談は当方が間に入って進めます。社内では、価格や納期などの判断をお願いします。</p></details>
+<details><summary>費用はどのくらいかかりますか</summary><p>商品、対象国、支援の範囲によって変わります。内容を伺ったうえでお見積もりします。</p></details>
+<details><summary>補助金は使えますか</summary><p>海外展開に使える国や自治体の制度があります。募集時期や条件は年度ごとに変わるため、ご相談の時点で公募中のものを確認します。</p></details>
+</section>
+
+<section class="band sea" id="about">
+<h2>事業概要</h2>
+<dl>
+<div><dt>屋号</dt><dd>Pacific Advisors</dd></div>
+<div><dt>設立</dt><dd>2026年1月1日</dd></div>
+<div><dt>所在地</dt><dd>東京都豊島区</dd></div>
+<div><dt>事業内容</dt><dd>地方の中小企業の海外販路開拓支援<br>海外バイヤー向けの日本商品の仕入れ、輸入支援</dd></div>
+</dl>
+</section>
+
+<section class="band peach two" id="contact">
+<div><h2>お問い合わせ</h2><p>商品名と、売ってみたい国があればお知らせください。まだ決まっていなくても構いません。</p>
+</div>
+<form id="contact-form">
+<label>会社名<input id="company" data-label="会社名" autocomplete="organization" required></label>
+<label>お名前<input id="name" data-label="お名前" autocomplete="name" required></label>
+<label>メールアドレス<input id="email" data-label="メールアドレス" type="email" autocomplete="email" required></label>
+<label>所在地（都道府県）<input id="area" data-label="所在地" autocomplete="address-level1"></label>
+<label class="full">商品とご相談内容<textarea id="message" data-label="ご相談内容" rows="5" required></textarea></label>
+<div class="full"><p class="note" style="margin:0 0 14px">送信前に<a href="privacy.html">プライバシーポリシー</a>をご確認ください。入力内容は外部サービス（Formspree）を通じて届きます。</p><button class="btn">送信する</button><output id="form-status" role="status"></output></div>
+</form>
+</section>
+</main>
+<footer><b>Pacific Advisors</b><a href="privacy.html">プライバシーポリシー</a><span>地方の中小企業の海外販路開拓と、海外バイヤーの仕入れ支援</span></footer>
+<script src="site.js"></script>
 </body>
 </html>
